@@ -1,0 +1,17 @@
+# CLAMS SDK (must match base image version)
+clams-python==1.3.3
+
+# Chapter-Llama dependencies not provided by clams-python-ffmpeg-torch2 base image
+llama-cookbook
+faster-whisper
+git+https://github.com/lucas-ventura/lutils.git
+git+https://github.com/idriscnrs/idr_torch.git
+hf_transfer
+pyarrow>=14.0.0
+pycocoevalcap
+hydra-core==1.3.2
+hydra-colorlog==1.2.0
+rich
+lightning
+torchmetrics
+bitsandbytes
